@@ -18,7 +18,7 @@
 #define PIN_BLK  13
 #define LCD_H_RES 160
 #define LCD_V_RES 128
-#define FRAMEBUFFER_V_SIZE 19 // 1/4 of screen
+#define FRAMEBUFFER_V_SIZE 16 // 1/8 of screen
 
 LV_IMAGE_DECLARE(stalin_sheet);
 LV_FONT_DECLARE(lv_font_main);
